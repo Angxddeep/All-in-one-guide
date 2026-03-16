@@ -4,3 +4,4 @@ public/*
 .docusaurus/
 build/
 node_modules/
+docs/.vitepress/cache/

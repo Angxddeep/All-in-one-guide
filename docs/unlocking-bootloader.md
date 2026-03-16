@@ -1,8 +1,8 @@
 ---
-hide:
-  - navigation
+title: Unlocking bootloader
 ---
-# **Unlocking bootloader**
+
+# Unlocking bootloader
 **It's the first step before doing anything, whether it's flashing custom ROM or rooting your device.**
 
 ## Requirements:
@@ -24,7 +24,7 @@ hide:
 
 **So, Xiaomi has decided to make the unlocking process more difficult if you want to follow the new process you can go [here](https://xdaforums.com/t/how-to-unlock-bootloader-on-xiaomi-hyperos-all-devices.4654009/), meanwhile there is a neat hack to use the old method which will save you a whole lot of time. Follow this GitHub [Project](https://github.com/TheAirBlow/HyperSploit) and download the script for your particular Operating System from the [release](https://github.com/TheAirBlow/HyperSploit/releases) page. Make sure to read the [README.md](https://github.com/TheAirBlow/HyperSploit?tab=readme-ov-file#hypersploit) first. After this you can continue the next steps.**
 
-:::warning
+::: warning
 New Method issues
 
 Just agree to MI user agreement in the next step if you are using the new method.

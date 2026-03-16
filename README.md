@@ -1,7 +1,19 @@
-# All in One Guide 
+# All in One Guide
 
-[![Built with Material for MkDocs](https://img.shields.io/badge/Material_for_MkDocs-526CFE?style=for-the-badge&logo=MaterialForMkDocs&logoColor=white)](https://squidfunk.github.io/mkdocs-material/)
+This project is now powered by VitePress.
 
-Feel free to fix any language issues or create a issue if anything needed to be updated
+## Development
 
+```bash
+bun install
+bun run dev
+```
+
+## Build
+
+```bash
+bun run build
+```
+
+Feel free to open an issue or submit a fix for outdated information or language issues.
 

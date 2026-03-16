@@ -1,8 +1,8 @@
 ---
-hide:
-  - navigation
+title: Rooting your device
 ---
-# **Rooting your device**
+
+# Rooting your device
 **You will need a laptop/PC for this. Bootloader must be unlocked for this.**
 
 
@@ -55,4 +55,3 @@ From here, you can go ahead and restart using the command:
 ```
 fastboot reboot
 ```
-

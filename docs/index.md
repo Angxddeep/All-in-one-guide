@@ -1,24 +1,37 @@
 ---
-hide:
-  - navigation
+layout: home
+
+hero:
+  name: All in one guide
+  text: Updated xaga guides in one place
+  tagline: Modern guides for POCO X4 GT, Redmi Note 11T Pro (+), and K50i.
+  image:
+    src: /img/images/logo.jpg
+    alt: All in one guide logo
+  actions:
+    - theme: brand
+      text: Unlock bootloader
+      link: /unlocking-bootloader
+    - theme: alt
+      text: Flash stock ROM
+      link: /stock
+
+features:
+  - title: Focused on xaga
+    details: Every page is written around POCO X4 GT, Redmi Note 11T Pro (+), and K50i devices.
+  - title: Practical steps
+    details: The guides stay close to the actual flashing and recovery workflow without extra filler.
 ---
 
-# **All in one guide**
-## Why I made this site:
-As new users are coming and choosing to flash custom ROMs or root their devices, I decided to make this site as most of the guides are kind of outdated which that can get you into some trouble while modifying your device.
+::: danger Disclaimer
+These guides are written for **POCO X4 GT / Redmi Note 11T Pro (+) / K50i (`xaga`)**. If you flash the wrong files or skip device-specific checks, you can brick your device. Make backups first and verify every file before flashing.
+:::
 
-Many things have been taken from old guides and I have just updated those and made a structured place to access them :).
+## Why this site exists
 
-**These guides are made on <ins>POCO X4 GT / Redmi Note 11T Pro (+) / K50i (xaga)</ins>. I am not responsible if things don't go as expected.**
+As new users started flashing custom ROMs and rooting their devices, a lot of the available guides were either scattered or outdated. This project reorganizes the useful parts into a clearer set of pages and updates the steps where older instructions can cause trouble.
 
-## Click here to continue:
-
-<p align="center">
-  <img src="/img/images/arrow.png" width="300" height="300" />
-</p>
-
-
-## Original resources which I modified:
+## Original resources
 
 - [Unlocking bootloader](https://telegra.ru/Unlocking-Bootloader-05-24)
 - [Rooting method](https://telegra.ru/Rooting-Method-02-15)
