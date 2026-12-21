@@ -4,7 +4,7 @@ export default defineConfig({
   title: 'All in one guide',
   description:
     'Guides for POCO X4 GT, Redmi Note 11T Pro (+), and K50i (xaga).',
-  base: '/All-in-one-guide/',
+  base: '/',
   lang: 'en-US',
   outDir: '../build',
   lastUpdated: true,
