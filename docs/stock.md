@@ -3,63 +3,54 @@ title: Flashing stock ROM
 ---
 
 # Flashing stock ROM
-MIUI Official Fastboot ROM Flashing Method by
-[@ChrisCatto](https://t.me/ChrisCatto).
+MIUI / HyperOS official fastboot ROM flashing method by [@ChrisCatto](https://t.me/ChrisCatto).
 
-**THIS GUIDE APPLIES ONLY ON OFFICIAL MIUI ROMS. NOT IN CUSTOM ROMS LIKE OPMOD, PAPER OS.**
+**THIS GUIDE APPLIES ONLY TO OFFICIAL MIUI / HYPEROS FASTBOOT ROMS, NOT CUSTOM ROMS LIKE OPMOD OR PAPER OS.**
 
-## Requirements:
+## Requirements
 
-* A PC/Laptop
-
+* A PC/laptop (Windows)
 * A USB cable
+* An unlocked bootloader
 
-* Unlocked bootloader
+## Getting the fastboot ROM
 
-## Getting the fastboot ROM:
-
-Get the latest fastboot ROM from the group by sending the command */fastboot xaga* or from [here](https://xmfirmwareupdater.com/hyperos/xaga/) but make sure the ROM which you're downloading is a fastboot ROM and not recovery.
+Get the latest fastboot ROM from the group by sending `/fastboot xaga`, or download it from [here](https://xmfirmwareupdater.com/hyperos/xaga/). Make sure the ROM you download is a **fastboot ROM** and not a recovery ROM.
 
 ::: warning
-ROM must be extracted in C Drive without any subsequent sub folders.
+The ROM must be extracted directly to `C:\` without any subfolders.
 :::
 
-## Installing Mi Flash tool:
+## Installing Mi Flash Tool
 
-1. Download and unzip Mi Flash tool, get the latest version from [here](https://xiaomiflashtool.com/).
+1. Download and unzip the latest version of **Mi Flash Tool** from [here](https://xiaomiflashtool.com/).
 
-2. Run Mi Flash tool.
+2. Run Mi Flash Tool.
 
 ::: warning
-If you get this error then just make a log folder in the unzipped directory of Mi Flash tool.
+If you get the error shown below, create a `log` folder in the unzipped Mi Flash Tool directory.
 :::
 
 ![error](/img/images/miflasherror.png)
 
-## Flashing Process:
+## Flashing process
 
-1. Reboot phone in fastboot mode by pressing power button and volume down button. 
+1. Reboot your phone into fastboot mode by pressing and holding the **Power** and **Volume Down** buttons.
 
-2. Once phone is in fastboot mode, connect phone to PC / Laptop.
+2. Once your phone is in fastboot mode, connect it to your PC/laptop.
 
-3. On the bottom right corner of Mi Flash tool, there are 3 bullet marks. Each of them means the following:
+3. In the bottom-right corner of Mi Flash Tool, there are 3 radio buttons:
 
-***
-* **Clean all and lock - This will flash stock ROM, wipe data and relock bootloader.**
+* **Clean all and lock** — flashes the stock ROM, wipes user data, and relocks the bootloader.
+* **Clean all** — wipes user data and flashes the stock ROM without relocking the bootloader.
+* **Save user data** — flashes the stock ROM while keeping existing user data (only works if the ROM version matches the one already installed on your device).
 
-* **Clean all - This will wipe user data and flash stock ROM. This will not relock bootloader.**
+4. In the top-left corner, click **Select**, choose the extracted fastboot firmware folder, and click **OK**.
 
-* **Save User Data - This will flash stock ROM and keep existing user data. But it will only work if ROM version is same as the one already flashed on your device.**
+5. Click **Refresh** and your device should be detected. If it isn't, try installing the drivers from the **Driver** section at the top left.
 
-***
+6. Click **Flash** to start flashing.
 
-4. On the top left corner, click select, go to the extracted fastboot firmware folder, and click OK. 
+The flashing process typically takes around 300–600 seconds. It can occasionally take longer, which is fine as long as the device boots into the system. If you chose not to lock the bootloader, an error may pop up when flashing finishes; you can ignore it. If you get a timeout error, install the [20181115 version](https://xiaomiflashtool.com/download/xiaomi-flash-tool-20181115) of Mi Flash Tool and repeat the process.
 
-5. Click refresh and your device should be detected. If it doesn't try installing drivers for your device on the driver section on top left.
-
-6. Start flashing by clicking flash. 
-
-
-The flashing process could take around 300-600 seconds. There have been times where it took longer but it's going to be fine as long as the device boots into system. If you choose not to lock the bootloader an error will pop up when flashing is done, just ignore it. If you get a timeout error, install the [20181115 version](https://xiaomiflashtool.com/download/xiaomi-flash-tool-20181115) of Mi Flash tool and repeat the flashing process.
-
-If you are stuck, seek help from the [support group](https://t.me/XAGASupport).
+If you are stuck, ask for help in the [support group](https://t.me/XAGASupport).

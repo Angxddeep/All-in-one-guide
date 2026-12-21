@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress';
 export default defineConfig({
   title: 'All in one guide',
   description:
-    'Modern guides for POCO X4 GT, Redmi Note 11T Pro (+), and K50i (xaga).',
+    'Guides for POCO X4 GT, Redmi Note 11T Pro (+), and K50i (xaga).',
   base: '/All-in-one-guide/',
   lang: 'en-US',
   outDir: '../build',
@@ -27,7 +27,7 @@ export default defineConfig({
           { text: 'Unlocking bootloader', link: '/unlocking-bootloader' },
           { text: 'Rooting your device', link: '/root' },
           { text: 'Flashing stock ROM', link: '/stock' },
-          { text: 'Flashing CFW on xaga and unbrick it', link: '/unbrick' },
+          { text: 'Flashing CFW on xaga and unbricking', link: '/unbrick' },
         ],
       },
     ],

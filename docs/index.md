@@ -4,7 +4,7 @@ layout: home
 hero:
   name: All in one guide
   text: Updated xaga guides in one place
-  tagline: Modern guides for POCO X4 GT, Redmi Note 11T Pro (+), and K50i.
+  tagline: Guides for POCO X4 GT, Redmi Note 11T Pro (+), and K50i.
   image:
     src: /img/images/logo.jpg
     alt: All in one guide logo
@@ -29,7 +29,7 @@ These guides are written for **POCO X4 GT / Redmi Note 11T Pro (+) / K50i (`xaga
 
 ## Why this site exists
 
-As new users started flashing custom ROMs and rooting their devices, a lot of the available guides were either scattered or outdated. This project reorganizes the useful parts into a clearer set of pages and updates the steps where older instructions can cause trouble.
+A lot of the available guides for flashing custom ROMs and rooting were scattered or outdated. This project reorganizes the useful parts into a clearer set of pages and updates steps where older instructions can cause trouble.
 
 ## Original resources
 

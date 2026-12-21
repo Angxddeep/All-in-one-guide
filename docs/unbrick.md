@@ -1,7 +1,7 @@
 ---
-title: Flashing CFW on xaga and unbrick it
+title: Flashing CFW on xaga and unbricking
 ---
 
-# Flashing `CFW` on `xaga` and unbrick it
+# Flashing CFW on xaga and unbricking
 
-**The whole guide is available [here](https://wiki.itsvixano.me/device_specific/preloader_xaga/) by [Giovanni Ricca](https://github.com/ItsVixano) just follow that guide.**
+Follow the full guide by [Giovanni Ricca](https://github.com/ItsVixano) on [his wiki](https://wiki.itsvixano.me/device_specific/preloader_xaga/).
