@@ -15,12 +15,6 @@ hero:
     - theme: alt
       text: Flash stock ROM
       link: /stock
-
-features:
-  - title: Focused on xaga
-    details: Every page is written around POCO X4 GT, Redmi Note 11T Pro (+), and K50i devices.
-  - title: Practical steps
-    details: The guides stay close to the actual flashing and recovery workflow without extra filler.
 ---
 
 ::: danger Disclaimer
@@ -31,7 +25,7 @@ These guides are written for **POCO X4 GT / Redmi Note 11T Pro (+) / K50i (`xaga
 
 A lot of the available guides for flashing custom ROMs and rooting were scattered or outdated. This project reorganizes the useful parts into a clearer set of pages and updates steps where older instructions can cause trouble.
 
-## Original resources
+## References
 
 - [Unlocking bootloader](https://telegra.ru/Unlocking-Bootloader-05-24)
 - [Rooting method](https://telegra.ru/Rooting-Method-02-15)
